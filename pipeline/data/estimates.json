@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01T10:21:34.411Z",
+  "fetchedAt": "2026-12-01T19:01:53.727Z",
   "source": "finnhub-free",
   "note": "Observational only. apply-estimates.js decides when a name switches off AJ.",
   "coverage": "21/22",
@@ -32,16 +32,16 @@
         }
       ],
       "symbol": "MU",
-      "consensusNtm": 183.2606,
+      "consensusNtm": 183.1991,
       "quarters": 2,
       "derived": 2,
-      "step": 1.102,
+      "step": 1.101,
       "forward": [
         {
           "fy": 2027,
           "q": 1,
           "reportDate": "2026-12-17",
-          "eps": 39.3702
+          "eps": 39.3915
         },
         {
           "fy": 2027,
@@ -203,7 +203,7 @@
         }
       ],
       "symbol": "ORCL",
-      "consensusNtm": 8.931,
+      "consensusNtm": 8.9309,
       "quarters": 3,
       "derived": 1,
       "step": 1.101,
@@ -212,7 +212,7 @@
           "fy": 2027,
           "q": 2,
           "reportDate": "2026-12-14",
-          "eps": 1.934
+          "eps": 1.9338
         },
         {
           "fy": 2027,
@@ -956,7 +956,7 @@
         }
       ],
       "symbol": "AVGO",
-      "consensusNtm": 17.5011,
+      "consensusNtm": 17.5009,
       "quarters": 3,
       "derived": 1,
       "step": 1.081,
@@ -965,7 +965,7 @@
           "fy": 2026,
           "q": 4,
           "reportDate": "2026-12-09",
-          "eps": 3.8912
+          "eps": 3.8908
         },
         {
           "fy": 2027,
