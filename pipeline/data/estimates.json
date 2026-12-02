@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-01T22:42:21.783Z",
+  "fetchedAt": "2026-12-02T03:08:39.354Z",
   "source": "finnhub-free",
   "note": "Observational only. apply-estimates.js decides when a name switches off AJ.",
-  "coverage": "21/22",
+  "coverage": "22/22",
   "estimates": {
     "MU": {
       "ticker": "MU",
@@ -32,10 +32,10 @@
         }
       ],
       "symbol": "MU",
-      "consensusNtm": 183.1991,
-      "quarters": 2,
-      "derived": 2,
-      "step": 1.101,
+      "consensusNtm": 180.8908,
+      "quarters": 4,
+      "derived": 0,
+      "step": 1.089,
       "forward": [
         {
           "fy": 2027,
@@ -47,19 +47,31 @@
           "fy": 2027,
           "q": 2,
           "reportDate": "2027-03-16",
-          "eps": 43.3867
+          "eps": 43.4212
+        },
+        {
+          "fy": 2027,
+          "q": 3,
+          "reportDate": "2027-06-22",
+          "eps": 47.2617
+        },
+        {
+          "fy": 2027,
+          "q": 4,
+          "reportDate": "2027-09-28",
+          "eps": 50.8164
         }
       ],
-      "approx": true,
+      "approx": false,
       "periods": [
         "FY2027Q1",
         "FY2027Q2",
-        "derived",
-        "derived"
+        "FY2027Q3",
+        "FY2027Q4"
       ],
       "nextReport": "2026-12-17",
       "status": "ok",
-      "vsAj": 103.6
+      "vsAj": 101
     },
     "SNDK": {
       "ticker": "SNDK",
@@ -89,34 +101,46 @@
         }
       ],
       "symbol": "SNDK",
-      "consensusNtm": 29.4204,
-      "quarters": 2,
-      "derived": 2,
-      "step": 1.008,
+      "consensusNtm": 31.5577,
+      "quarters": 4,
+      "derived": 0,
+      "step": 1.069,
       "forward": [
         {
           "fy": 2027,
           "q": 2,
           "reportDate": "2027-01-27",
-          "eps": 7.2699
+          "eps": 7.2629
         },
         {
           "fy": 2027,
           "q": 3,
           "reportDate": "2027-04-28",
-          "eps": 7.3264
+          "eps": 7.3089
+        },
+        {
+          "fy": 2027,
+          "q": 4,
+          "reportDate": "2027-08-03",
+          "eps": 8.1209
+        },
+        {
+          "fy": 2028,
+          "q": 1,
+          "reportDate": "2027-10-27",
+          "eps": 8.865
         }
       ],
-      "approx": true,
+      "approx": false,
       "periods": [
         "FY2027Q2",
         "FY2027Q3",
-        "derived",
-        "derived"
+        "FY2027Q4",
+        "FY2028Q1"
       ],
       "nextReport": "2027-01-27",
       "status": "ok",
-      "vsAj": -43.4
+      "vsAj": -39.3
     },
     "LITE": {
       "ticker": "LITE",
@@ -146,10 +170,10 @@
         }
       ],
       "symbol": "LITE",
-      "consensusNtm": 29.7655,
-      "quarters": 2,
-      "derived": 2,
-      "step": 1.13,
+      "consensusNtm": 29.7082,
+      "quarters": 4,
+      "derived": 0,
+      "step": 1.127,
       "forward": [
         {
           "fy": 2027,
@@ -162,18 +186,30 @@
           "q": 3,
           "reportDate": "2027-05-03",
           "eps": 6.9346
+        },
+        {
+          "fy": 2027,
+          "q": 4,
+          "reportDate": "2027-08-09",
+          "eps": 7.8489
+        },
+        {
+          "fy": 2028,
+          "q": 1,
+          "reportDate": "2027-11-01",
+          "eps": 8.7889
         }
       ],
-      "approx": true,
+      "approx": false,
       "periods": [
         "FY2027Q2",
         "FY2027Q3",
-        "derived",
-        "derived"
+        "FY2027Q4",
+        "FY2028Q1"
       ],
       "nextReport": "2027-02-01",
       "status": "ok",
-      "vsAj": 27.8
+      "vsAj": 27.6
     },
     "ORCL": {
       "ticker": "ORCL",
@@ -203,10 +239,10 @@
         }
       ],
       "symbol": "ORCL",
-      "consensusNtm": 8.9309,
+      "consensusNtm": 8.9336,
       "quarters": 3,
       "derived": 1,
-      "step": 1.101,
+      "step": 1.102,
       "forward": [
         {
           "fy": 2027,
@@ -218,13 +254,13 @@
           "fy": 2027,
           "q": 3,
           "reportDate": "2027-03-08",
-          "eps": 2.0669
+          "eps": 2.0664
         },
         {
           "fy": 2027,
           "q": 4,
           "reportDate": "2027-06-08",
-          "eps": 2.3461
+          "eps": 2.3473
         }
       ],
       "approx": true,
@@ -236,7 +272,7 @@
       ],
       "nextReport": "2026-12-14",
       "status": "ok",
-      "vsAj": -2.4
+      "vsAj": -2.3
     },
     "META": {
       "ticker": "META",
@@ -266,34 +302,46 @@
         }
       ],
       "symbol": "META",
-      "consensusNtm": 29.1245,
-      "quarters": 2,
-      "derived": 2,
-      "step": 0.892,
+      "consensusNtm": 32.6416,
+      "quarters": 4,
+      "derived": 0,
+      "step": 0.999,
       "forward": [
         {
           "fy": 2026,
           "q": 4,
           "reportDate": "2027-01-26",
-          "eps": 8.5681
+          "eps": 8.5502
         },
         {
           "fy": 2027,
           "q": 1,
           "reportDate": "2027-04-27",
-          "eps": 7.6457
+          "eps": 7.6451
+        },
+        {
+          "fy": 2027,
+          "q": 2,
+          "reportDate": "2027-07-27",
+          "eps": 7.9143
+        },
+        {
+          "fy": 2027,
+          "q": 3,
+          "reportDate": "2027-10-19",
+          "eps": 8.532
         }
       ],
-      "approx": true,
+      "approx": false,
       "periods": [
         "FY2026Q4",
         "FY2027Q1",
-        "derived",
-        "derived"
+        "FY2027Q2",
+        "FY2027Q3"
       ],
       "nextReport": "2027-01-26",
       "status": "ok",
-      "vsAj": -4.5
+      "vsAj": 7
     },
     "NVDA": {
       "ticker": "NVDA",
@@ -323,10 +371,10 @@
         }
       ],
       "symbol": "NVDA",
-      "consensusNtm": 14.67,
-      "quarters": 2,
-      "derived": 2,
-      "step": 1.15,
+      "consensusNtm": 14.7215,
+      "quarters": 4,
+      "derived": 0,
+      "step": 1.152,
       "forward": [
         {
           "fy": 2027,
@@ -338,19 +386,31 @@
           "fy": 2028,
           "q": 1,
           "reportDate": "2027-05-18",
-          "eps": 3.3784
+          "eps": 3.3843
+        },
+        {
+          "fy": 2028,
+          "q": 2,
+          "reportDate": "2027-08-24",
+          "eps": 3.9081
+        },
+        {
+          "fy": 2028,
+          "q": 3,
+          "reportDate": "2027-11-15",
+          "eps": 4.4916
         }
       ],
-      "approx": true,
+      "approx": false,
       "periods": [
         "FY2027Q4",
         "FY2028Q1",
-        "derived",
-        "derived"
+        "FY2028Q2",
+        "FY2028Q3"
       ],
       "nextReport": "2027-02-23",
       "status": "ok",
-      "vsAj": -9.2
+      "vsAj": -8.9
     },
     "UBER": {
       "ticker": "UBER",
@@ -361,7 +421,7 @@
         {
           "period": "2026-09-30",
           "actual": 0.25,
-          "est": 0.9838
+          "est": 0.9817
         },
         {
           "period": "2026-06-30",
@@ -380,34 +440,46 @@
         }
       ],
       "symbol": "UBER",
-      "consensusNtm": 3.8173,
-      "quarters": 2,
-      "derived": 2,
-      "step": 0.956,
+      "consensusNtm": 4.1981,
+      "quarters": 4,
+      "derived": 0,
+      "step": 1.034,
       "forward": [
         {
           "fy": 2026,
           "q": 4,
           "reportDate": "2027-02-02",
-          "eps": 1.0193
+          "eps": 1.0211
         },
         {
           "fy": 2027,
           "q": 1,
           "reportDate": "2027-05-04",
-          "eps": 0.9747
+          "eps": 0.973
+        },
+        {
+          "fy": 2027,
+          "q": 2,
+          "reportDate": "2027-08-03",
+          "eps": 1.0756
+        },
+        {
+          "fy": 2027,
+          "q": 3,
+          "reportDate": "2027-11-08",
+          "eps": 1.1284
         }
       ],
-      "approx": true,
+      "approx": false,
       "periods": [
         "FY2026Q4",
         "FY2027Q1",
-        "derived",
-        "derived"
+        "FY2027Q2",
+        "FY2027Q3"
       ],
       "nextReport": "2027-02-02",
       "status": "ok",
-      "vsAj": 3.4
+      "vsAj": 13.8
     },
     "TSLA": {
       "ticker": "TSLA",
@@ -437,34 +509,46 @@
         }
       ],
       "symbol": "TSLA",
-      "consensusNtm": 1.6487,
-      "quarters": 2,
-      "derived": 2,
-      "step": 0.923,
+      "consensusNtm": 2.0162,
+      "quarters": 4,
+      "derived": 0,
+      "step": 1.069,
       "forward": [
         {
           "fy": 2026,
           "q": 4,
           "reportDate": "2027-01-26",
-          "eps": 0.4629
+          "eps": 0.4716
         },
         {
           "fy": 2027,
           "q": 1,
           "reportDate": "2027-04-20",
-          "eps": 0.4273
+          "eps": 0.4267
+        },
+        {
+          "fy": 2027,
+          "q": 2,
+          "reportDate": "2027-07-20",
+          "eps": 0.5419
+        },
+        {
+          "fy": 2027,
+          "q": 3,
+          "reportDate": "2027-10-19",
+          "eps": 0.576
         }
       ],
-      "approx": true,
+      "approx": false,
       "periods": [
         "FY2026Q4",
         "FY2027Q1",
-        "derived",
-        "derived"
+        "FY2027Q2",
+        "FY2027Q3"
       ],
       "nextReport": "2027-01-26",
       "status": "ok",
-      "vsAj": -65.7
+      "vsAj": -58
     },
     "AMZN": {
       "ticker": "AMZN",
@@ -494,10 +578,10 @@
         }
       ],
       "symbol": "AMZN",
-      "consensusNtm": 9.1909,
-      "quarters": 2,
-      "derived": 2,
-      "step": 0.959,
+      "consensusNtm": 10.0662,
+      "quarters": 4,
+      "derived": 0,
+      "step": 1.031,
       "forward": [
         {
           "fy": 2026,
@@ -510,18 +594,30 @@
           "q": 1,
           "reportDate": "2027-04-27",
           "eps": 2.3435
+        },
+        {
+          "fy": 2027,
+          "q": 2,
+          "reportDate": "2027-07-28",
+          "eps": 2.5985
+        },
+        {
+          "fy": 2027,
+          "q": 3,
+          "reportDate": "2027-10-27",
+          "eps": 2.6811
         }
       ],
-      "approx": true,
+      "approx": false,
       "periods": [
         "FY2026Q4",
         "FY2027Q1",
-        "derived",
-        "derived"
+        "FY2027Q2",
+        "FY2027Q3"
       ],
       "nextReport": "2027-02-03",
       "status": "ok",
-      "vsAj": 17.8
+      "vsAj": 29.1
     },
     "TSM": {
       "ticker": "TSM",
@@ -551,10 +647,10 @@
         }
       ],
       "symbol": "TSM",
-      "consensusNtm": 136.7138,
-      "quarters": 2,
-      "derived": 2,
-      "step": 1.014,
+      "consensusNtm": 143.836,
+      "quarters": 4,
+      "derived": 0,
+      "step": 1.063,
       "forward": [
         {
           "fy": 2026,
@@ -567,18 +663,30 @@
           "q": 1,
           "reportDate": "2027-04-14",
           "eps": 33.9401
+        },
+        {
+          "fy": 2027,
+          "q": 2,
+          "reportDate": "2027-07-14",
+          "eps": 36.2411
+        },
+        {
+          "fy": 2027,
+          "q": 3,
+          "reportDate": "2027-10-13",
+          "eps": 40.1785
         }
       ],
-      "approx": true,
+      "approx": false,
       "periods": [
         "FY2026Q4",
         "FY2027Q1",
-        "derived",
-        "derived"
+        "FY2027Q2",
+        "FY2027Q3"
       ],
       "nextReport": "2027-01-13",
       "status": "ok",
-      "vsAj": 507.6
+      "vsAj": 539.3
     },
     "PLTR": {
       "ticker": "PLTR",
@@ -608,34 +716,46 @@
         }
       ],
       "symbol": "PLTR",
-      "consensusNtm": 2.1218,
-      "quarters": 2,
-      "derived": 2,
-      "step": 0.999,
+      "consensusNtm": 2.3409,
+      "quarters": 4,
+      "derived": 0,
+      "step": 1.083,
       "forward": [
         {
           "fy": 2026,
           "q": 4,
           "reportDate": "2027-02-01",
-          "eps": 0.5309
+          "eps": 0.5337
         },
         {
           "fy": 2027,
           "q": 1,
           "reportDate": "2027-05-03",
-          "eps": 0.5306
+          "eps": 0.5291
+        },
+        {
+          "fy": 2027,
+          "q": 2,
+          "reportDate": "2027-08-02",
+          "eps": 0.6002
+        },
+        {
+          "fy": 2027,
+          "q": 3,
+          "reportDate": "2027-11-01",
+          "eps": 0.6779
         }
       ],
-      "approx": true,
+      "approx": false,
       "periods": [
         "FY2026Q4",
         "FY2027Q1",
-        "derived",
-        "derived"
+        "FY2027Q2",
+        "FY2027Q3"
       ],
       "nextReport": "2027-02-01",
       "status": "ok",
-      "vsAj": -13.7
+      "vsAj": -4.8
     },
     "AMD": {
       "ticker": "AMD",
@@ -665,10 +785,10 @@
         }
       ],
       "symbol": "AMD",
-      "consensusNtm": 14.284,
-      "quarters": 2,
-      "derived": 2,
-      "step": 1.123,
+      "consensusNtm": 15.2004,
+      "quarters": 4,
+      "derived": 0,
+      "step": 1.176,
       "forward": [
         {
           "fy": 2026,
@@ -681,18 +801,30 @@
           "q": 1,
           "reportDate": "2027-05-03",
           "eps": 3.3416
+        },
+        {
+          "fy": 2027,
+          "q": 2,
+          "reportDate": "2027-08-02",
+          "eps": 4.0436
+        },
+        {
+          "fy": 2027,
+          "q": 3,
+          "reportDate": "2027-11-01",
+          "eps": 4.8396
         }
       ],
-      "approx": true,
+      "approx": false,
       "periods": [
         "FY2026Q4",
         "FY2027Q1",
-        "derived",
-        "derived"
+        "FY2027Q2",
+        "FY2027Q3"
       ],
       "nextReport": "2027-02-01",
       "status": "ok",
-      "vsAj": 20.8
+      "vsAj": 28.6
     },
     "ASML": {
       "ticker": "ASML",
@@ -722,34 +854,46 @@
         }
       ],
       "symbol": "ASML",
-      "consensusNtm": 50.8052,
-      "quarters": 2,
-      "derived": 2,
-      "step": 0.883,
+      "consensusNtm": 58.8219,
+      "quarters": 4,
+      "derived": 0,
+      "step": 1.007,
       "forward": [
         {
           "fy": 2026,
           "q": 4,
           "reportDate": "2027-01-27",
-          "eps": 15.1683
+          "eps": 15.4758
         },
         {
           "fy": 2027,
           "q": 1,
           "reportDate": "2027-04-28",
-          "eps": 13.3885
+          "eps": 13.3722
+        },
+        {
+          "fy": 2027,
+          "q": 2,
+          "reportDate": "2027-07-21",
+          "eps": 14.187
+        },
+        {
+          "fy": 2027,
+          "q": 3,
+          "reportDate": "2027-10-20",
+          "eps": 15.7869
         }
       ],
-      "approx": true,
+      "approx": false,
       "periods": [
         "FY2026Q4",
         "FY2027Q1",
-        "derived",
-        "derived"
+        "FY2027Q2",
+        "FY2027Q3"
       ],
       "nextReport": "2027-01-27",
       "status": "ok",
-      "vsAj": -4.1
+      "vsAj": 11
     },
     "INTC": {
       "ticker": "INTC",
@@ -779,10 +923,10 @@
         }
       ],
       "symbol": "INTC",
-      "consensusNtm": 1.0837,
-      "quarters": 2,
-      "derived": 2,
-      "step": 1.043,
+      "consensusNtm": 1.3887,
+      "quarters": 4,
+      "derived": 0,
+      "step": 1.26,
       "forward": [
         {
           "fy": 2026,
@@ -795,25 +939,42 @@
           "q": 1,
           "reportDate": "2027-04-21",
           "eps": 0.265
+        },
+        {
+          "fy": 2027,
+          "q": 2,
+          "reportDate": "2027-07-21",
+          "eps": 0.3614
+        },
+        {
+          "fy": 2027,
+          "q": 3,
+          "reportDate": "2027-10-27",
+          "eps": 0.5082
         }
       ],
-      "approx": true,
+      "approx": false,
       "periods": [
         "FY2026Q4",
         "FY2027Q1",
-        "derived",
-        "derived"
+        "FY2027Q2",
+        "FY2027Q3"
       ],
       "nextReport": "2027-01-20",
       "status": "ok",
-      "vsAj": -69.9
+      "vsAj": -61.4
     },
     "MRVL": {
       "ticker": "MRVL",
       "ajEps": 6.2,
-      "lastReport": "2026-09-30",
-      "lastActual": 0.94,
+      "lastReport": "2026-12-31",
+      "lastActual": 1.11,
       "history": [
+        {
+          "period": "2026-12-31",
+          "actual": 1.11,
+          "est": 1.1133
+        },
         {
           "period": "2026-09-30",
           "actual": 0.94,
@@ -828,25 +989,14 @@
           "period": "2026-03-31",
           "actual": 0.8,
           "est": 0.8033
-        },
-        {
-          "period": "2025-12-31",
-          "actual": 0.76,
-          "est": 0.7495
         }
       ],
       "symbol": "MRVL",
-      "consensusNtm": 5.7745,
+      "consensusNtm": 6.5715,
       "quarters": 3,
       "derived": 1,
-      "step": 1.166,
+      "step": 1.119,
       "forward": [
-        {
-          "fy": 2027,
-          "q": 3,
-          "reportDate": "2026-12-01",
-          "eps": 1.1133
-        },
         {
           "fy": 2027,
           "q": 4,
@@ -858,18 +1008,24 @@
           "q": 1,
           "reportDate": "2027-05-25",
           "eps": 1.513
+        },
+        {
+          "fy": 2028,
+          "q": 2,
+          "reportDate": "2027-08-25",
+          "eps": 1.7338
         }
       ],
       "approx": true,
       "periods": [
-        "FY2027Q3",
         "FY2027Q4",
         "FY2028Q1",
+        "FY2028Q2",
         "derived"
       ],
-      "nextReport": "2026-12-01",
+      "nextReport": "2027-03-04",
       "status": "ok",
-      "vsAj": -6.9
+      "vsAj": 6
     },
     "AMAT": {
       "ticker": "AMAT",
@@ -899,10 +1055,10 @@
         }
       ],
       "symbol": "AMAT",
-      "consensusNtm": 19.6951,
-      "quarters": 2,
-      "derived": 2,
-      "step": 1.066,
+      "consensusNtm": 19.8195,
+      "quarters": 4,
+      "derived": 0,
+      "step": 1.071,
       "forward": [
         {
           "fy": 2027,
@@ -915,18 +1071,30 @@
           "q": 2,
           "reportDate": "2027-05-12",
           "eps": 4.7562
+        },
+        {
+          "fy": 2027,
+          "q": 3,
+          "reportDate": "2027-08-11",
+          "eps": 5.1249
+        },
+        {
+          "fy": 2027,
+          "q": 4,
+          "reportDate": "2027-11-10",
+          "eps": 5.4776
         }
       ],
-      "approx": true,
+      "approx": false,
       "periods": [
         "FY2027Q1",
         "FY2027Q2",
-        "derived",
-        "derived"
+        "FY2027Q3",
+        "FY2027Q4"
       ],
       "nextReport": "2027-02-10",
       "status": "ok",
-      "vsAj": 57.6
+      "vsAj": 58.6
     },
     "AVGO": {
       "ticker": "AVGO",
@@ -956,10 +1124,10 @@
         }
       ],
       "symbol": "AVGO",
-      "consensusNtm": 17.5009,
+      "consensusNtm": 17.5513,
       "quarters": 3,
       "derived": 1,
-      "step": 1.081,
+      "step": 1.082,
       "forward": [
         {
           "fy": 2026,
@@ -971,13 +1139,13 @@
           "fy": 2027,
           "q": 1,
           "reportDate": "2027-03-02",
-          "eps": 4.1471
+          "eps": 4.1676
         },
         {
           "fy": 2027,
           "q": 2,
           "reportDate": "2027-06-01",
-          "eps": 4.5472
+          "eps": 4.5586
         }
       ],
       "approx": true,
@@ -989,7 +1157,7 @@
       ],
       "nextReport": "2026-12-09",
       "status": "ok",
-      "vsAj": 1.5
+      "vsAj": 1.7
     },
     "MSFT": {
       "ticker": "MSFT",
@@ -1019,34 +1187,46 @@
         }
       ],
       "symbol": "MSFT",
-      "consensusNtm": 20.3534,
-      "quarters": 2,
-      "derived": 2,
-      "step": 1.017,
+      "consensusNtm": 21.1356,
+      "quarters": 4,
+      "derived": 0,
+      "step": 1.054,
       "forward": [
         {
           "fy": 2027,
           "q": 2,
           "reportDate": "2027-01-26",
-          "eps": 4.9626
+          "eps": 4.9621
         },
         {
           "fy": 2027,
           "q": 3,
           "reportDate": "2027-04-27",
           "eps": 5.0455
+        },
+        {
+          "fy": 2027,
+          "q": 4,
+          "reportDate": "2027-07-27",
+          "eps": 5.3207
+        },
+        {
+          "fy": 2028,
+          "q": 1,
+          "reportDate": "2027-10-26",
+          "eps": 5.8073
         }
       ],
-      "approx": true,
+      "approx": false,
       "periods": [
         "FY2027Q2",
         "FY2027Q3",
-        "derived",
-        "derived"
+        "FY2027Q4",
+        "FY2028Q1"
       ],
       "nextReport": "2027-01-26",
       "status": "ok",
-      "vsAj": 25.6
+      "vsAj": 30.5
     },
     "AAPL": {
       "ticker": "AAPL",
@@ -1076,34 +1256,46 @@
         }
       ],
       "symbol": "AAPL",
-      "consensusNtm": 7.9914,
-      "quarters": 2,
-      "derived": 2,
-      "step": 0.742,
+      "consensusNtm": 9.4881,
+      "quarters": 4,
+      "derived": 0,
+      "step": 0.909,
       "forward": [
         {
           "fy": 2027,
           "q": 1,
           "reportDate": "2027-01-27",
-          "eps": 2.9588
+          "eps": 2.9581
         },
         {
           "fy": 2027,
           "q": 2,
           "reportDate": "2027-04-28",
-          "eps": 2.1953
+          "eps": 2.1978
+        },
+        {
+          "fy": 2027,
+          "q": 3,
+          "reportDate": "2027-07-28",
+          "eps": 2.1112
+        },
+        {
+          "fy": 2027,
+          "q": 4,
+          "reportDate": "2027-11-01",
+          "eps": 2.221
         }
       ],
-      "approx": true,
+      "approx": false,
       "periods": [
         "FY2027Q1",
         "FY2027Q2",
-        "derived",
-        "derived"
+        "FY2027Q3",
+        "FY2027Q4"
       ],
       "nextReport": "2027-01-27",
       "status": "ok",
-      "vsAj": -9.2
+      "vsAj": 7.8
     },
     "GOOGL": {
       "ticker": "GOOGL",
@@ -1133,34 +1325,46 @@
         }
       ],
       "symbol": "GOOGL",
-      "consensusNtm": 14.1338,
-      "quarters": 2,
-      "derived": 2,
-      "step": 1.061,
+      "consensusNtm": 14.1449,
+      "quarters": 4,
+      "derived": 0,
+      "step": 1.06,
       "forward": [
         {
           "fy": 2026,
           "q": 4,
           "reportDate": "2027-02-02",
-          "eps": 3.2277
+          "eps": 3.2257
         },
         {
           "fy": 2027,
           "q": 1,
           "reportDate": "2027-04-27",
-          "eps": 3.4235
+          "eps": 3.4284
+        },
+        {
+          "fy": 2027,
+          "q": 2,
+          "reportDate": "2027-07-20",
+          "eps": 3.6516
+        },
+        {
+          "fy": 2027,
+          "q": 3,
+          "reportDate": "2027-10-26",
+          "eps": 3.8392
         }
       ],
-      "approx": true,
+      "approx": false,
       "periods": [
         "FY2026Q4",
         "FY2027Q1",
-        "derived",
-        "derived"
+        "FY2027Q2",
+        "FY2027Q3"
       ],
       "nextReport": "2027-02-02",
       "status": "ok",
-      "vsAj": 22.9
+      "vsAj": 23
     },
     "XPEV": {
       "ticker": "XPEV",
@@ -1190,7 +1394,46 @@
         }
       ],
       "symbol": "XPEV",
-      "status": "no-forward"
+      "consensusNtm": -2.1027,
+      "quarters": 4,
+      "derived": 0,
+      "step": null,
+      "forward": [
+        {
+          "fy": 2026,
+          "q": 4,
+          "reportDate": "2027-03-18",
+          "eps": -0.5982
+        },
+        {
+          "fy": 2027,
+          "q": 1,
+          "reportDate": "2027-05-26",
+          "eps": -0.7293
+        },
+        {
+          "fy": 2027,
+          "q": 2,
+          "reportDate": "2027-08-23",
+          "eps": -0.4233
+        },
+        {
+          "fy": 2027,
+          "q": 3,
+          "reportDate": "2027-11-15",
+          "eps": -0.3519
+        }
+      ],
+      "approx": false,
+      "periods": [
+        "FY2026Q4",
+        "FY2027Q1",
+        "FY2027Q2",
+        "FY2027Q3"
+      ],
+      "nextReport": "2027-03-18",
+      "status": "ok",
+      "vsAj": null
     },
     "COHR": {
       "ticker": "COHR",
@@ -1220,10 +1463,10 @@
         }
       ],
       "symbol": "COHR",
-      "consensusNtm": 12.1046,
-      "quarters": 2,
-      "derived": 2,
-      "step": 1.141,
+      "consensusNtm": 11.9455,
+      "quarters": 4,
+      "derived": 0,
+      "step": 1.125,
       "forward": [
         {
           "fy": 2027,
@@ -1236,18 +1479,30 @@
           "q": 3,
           "reportDate": "2027-05-04",
           "eps": 2.8017
+        },
+        {
+          "fy": 2027,
+          "q": 4,
+          "reportDate": "2027-08-10",
+          "eps": 3.1913
+        },
+        {
+          "fy": 2028,
+          "q": 1,
+          "reportDate": "2027-11-02",
+          "eps": 3.498
         }
       ],
-      "approx": true,
+      "approx": false,
       "periods": [
         "FY2027Q2",
         "FY2027Q3",
-        "derived",
-        "derived"
+        "FY2027Q4",
+        "FY2028Q1"
       ],
       "nextReport": "2027-02-02",
       "status": "ok",
-      "vsAj": -26.1
+      "vsAj": -27.1
     }
   }
 }
