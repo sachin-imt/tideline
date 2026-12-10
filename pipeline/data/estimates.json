@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-09T21:25:31.208Z",
+  "fetchedAt": "2026-12-10T10:09:12.579Z",
   "source": "finnhub-free",
   "note": "Observational only. apply-estimates.js decides when a name switches off AJ.",
   "coverage": "22/22",
@@ -1099,9 +1099,14 @@
     "AVGO": {
       "ticker": "AVGO",
       "ajEps": 17.25,
-      "lastReport": "2026-09-30",
-      "lastActual": 3.32,
+      "lastReport": "2026-12-31",
+      "lastActual": 3.91,
       "history": [
+        {
+          "period": "2026-12-31",
+          "actual": 3.91,
+          "est": 3.8908
+        },
         {
           "period": "2026-09-30",
           "actual": 3.32,
@@ -1116,25 +1121,14 @@
           "period": "2026-03-31",
           "actual": 2.05,
           "est": 2.068
-        },
-        {
-          "period": "2025-12-31",
-          "actual": 1.95,
-          "est": 1.8996
         }
       ],
       "symbol": "AVGO",
-      "consensusNtm": 17.5513,
-      "quarters": 3,
-      "derived": 1,
-      "step": 1.082,
+      "consensusNtm": 19.1666,
+      "quarters": 2,
+      "derived": 2,
+      "step": 1.094,
       "forward": [
-        {
-          "fy": 2026,
-          "q": 4,
-          "reportDate": "2026-12-09",
-          "eps": 3.8908
-        },
         {
           "fy": 2027,
           "q": 1,
@@ -1150,14 +1144,14 @@
       ],
       "approx": true,
       "periods": [
-        "FY2026Q4",
         "FY2027Q1",
         "FY2027Q2",
+        "derived",
         "derived"
       ],
-      "nextReport": "2026-12-09",
+      "nextReport": "2027-03-02",
       "status": "ok",
-      "vsAj": 1.7
+      "vsAj": 11.1
     },
     "MSFT": {
       "ticker": "MSFT",
