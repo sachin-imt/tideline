@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-14T09:49:29.417Z",
+  "fetchedAt": "2026-12-15T15:54:48.430Z",
   "source": "finnhub-free",
   "note": "Observational only. apply-estimates.js decides when a name switches off AJ.",
   "coverage": "22/22",
@@ -214,9 +214,14 @@
     "ORCL": {
       "ticker": "ORCL",
       "ajEps": 9.1463,
-      "lastReport": "2026-09-30",
-      "lastActual": 1.92,
+      "lastReport": "2026-12-31",
+      "lastActual": 2.04,
       "history": [
+        {
+          "period": "2026-12-31",
+          "actual": 2.04,
+          "est": 1.9322
+        },
         {
           "period": "2026-09-30",
           "actual": 1.92,
@@ -231,25 +236,14 @@
           "period": "2026-03-31",
           "actual": 1.79,
           "est": 1.7365
-        },
-        {
-          "period": "2025-12-31",
-          "actual": 2.26,
-          "est": 1.6711
         }
       ],
       "symbol": "ORCL",
-      "consensusNtm": 8.9335,
-      "quarters": 3,
-      "derived": 1,
-      "step": 1.102,
+      "consensusNtm": 10.1076,
+      "quarters": 2,
+      "derived": 2,
+      "step": 1.136,
       "forward": [
-        {
-          "fy": 2027,
-          "q": 2,
-          "reportDate": "2026-12-14",
-          "eps": 1.9322
-        },
         {
           "fy": 2027,
           "q": 3,
@@ -265,14 +259,14 @@
       ],
       "approx": true,
       "periods": [
-        "FY2027Q2",
         "FY2027Q3",
         "FY2027Q4",
+        "derived",
         "derived"
       ],
-      "nextReport": "2026-12-14",
+      "nextReport": "2027-03-08",
       "status": "ok",
-      "vsAj": -2.3
+      "vsAj": 10.5
     },
     "META": {
       "ticker": "META",
