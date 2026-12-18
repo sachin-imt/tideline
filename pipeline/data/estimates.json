@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T13:32:06.109Z",
+  "fetchedAt": "2026-12-18T01:12:16.332Z",
   "source": "finnhub-free",
   "note": "Observational only. apply-estimates.js decides when a name switches off AJ.",
   "coverage": "22/22",
@@ -7,9 +7,14 @@
     "MU": {
       "ticker": "MU",
       "ajEps": 90,
-      "lastReport": "2026-09-30",
-      "lastActual": 33.42,
+      "lastReport": "2026-12-31",
+      "lastActual": 39.93,
       "history": [
+        {
+          "period": "2026-12-31",
+          "actual": 39.93,
+          "est": 39.3884
+        },
         {
           "period": "2026-09-30",
           "actual": 33.42,
@@ -24,25 +29,14 @@
           "period": "2026-03-31",
           "actual": 12.2,
           "est": 9.5849
-        },
-        {
-          "period": "2025-12-31",
-          "actual": 4.78,
-          "est": 4.072
         }
       ],
       "symbol": "MU",
-      "consensusNtm": 181.044,
-      "quarters": 4,
-      "derived": 0,
-      "step": 1.089,
+      "consensusNtm": 196.5306,
+      "quarters": 3,
+      "derived": 1,
+      "step": 1.08,
       "forward": [
-        {
-          "fy": 2027,
-          "q": 1,
-          "reportDate": "2026-12-17",
-          "eps": 39.3884
-        },
         {
           "fy": 2027,
           "q": 2,
@@ -62,16 +56,16 @@
           "eps": 50.8164
         }
       ],
-      "approx": false,
+      "approx": true,
       "periods": [
-        "FY2027Q1",
         "FY2027Q2",
         "FY2027Q3",
-        "FY2027Q4"
+        "FY2027Q4",
+        "derived"
       ],
-      "nextReport": "2026-12-17",
+      "nextReport": "2027-03-16",
       "status": "ok",
-      "vsAj": 101.2
+      "vsAj": 118.4
     },
     "SNDK": {
       "ticker": "SNDK",
