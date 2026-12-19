@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "generatedAt": "2026-12-19T10:05:26.839Z",
+  "generatedAt": "2026-12-19T12:35:14.505Z",
   "maxChanges": 15,
   "changeCount": 8,
   "truncated": false,
@@ -386,16 +386,16 @@
         "t": "MU",
         "kind": "switch",
         "from": 90,
-        "to": 181.044,
-        "approx": false,
-        "quarters": 4,
-        "derived": 0,
-        "reportedPeriod": "2026-09-30",
+        "to": 196.5306,
+        "approx": true,
+        "quarters": 3,
+        "derived": 1,
+        "reportedPeriod": "2026-12-31",
         "baseline": "2026-06-30",
-        "change": 1.0116,
-        "impliedPe": 5.5,
+        "change": 1.1836733333333334,
+        "impliedPe": 5.1,
         "overridden": [
-          "EPS moves 101% (gate 25%)"
+          "EPS moves 118% (gate 25%)"
         ],
         "viaStandingApproval": true
       },
