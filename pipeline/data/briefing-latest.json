@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "generatedAt": "2026-12-22T08:42:44.710Z",
+  "generatedAt": "2026-12-22T10:03:52.677Z",
   "maxChanges": 15,
   "changeCount": 2,
   "truncated": false,
@@ -211,6 +211,147 @@
         "baseline": "2026-06-30",
         "change": 0.2306260869565218,
         "impliedPe": 23.9
+      },
+      {
+        "t": "MU",
+        "kind": "switch",
+        "from": 90,
+        "to": 201.0577,
+        "approx": true,
+        "quarters": 3,
+        "derived": 1,
+        "reportedPeriod": "2026-12-31",
+        "baseline": "2026-06-30",
+        "change": 1.2339744444444445,
+        "impliedPe": 5,
+        "overridden": [
+          "EPS moves 123% (gate 25%)"
+        ],
+        "viaStandingApproval": true
+      },
+      {
+        "t": "META",
+        "kind": "switch",
+        "from": 30.5,
+        "to": 32.3701,
+        "approx": false,
+        "quarters": 4,
+        "derived": 0,
+        "reportedPeriod": "2026-09-30",
+        "baseline": "2026-06-30",
+        "change": 0.06131475409836068,
+        "impliedPe": 19
+      },
+      {
+        "t": "NVDA",
+        "kind": "switch",
+        "from": 16.16,
+        "to": 14.7335,
+        "approx": false,
+        "quarters": 4,
+        "derived": 0,
+        "reportedPeriod": "2026-12-31",
+        "baseline": "2026-09-30",
+        "change": 0.0882735148514852,
+        "impliedPe": 15.3
+      },
+      {
+        "t": "UBER",
+        "kind": "switch",
+        "from": 3.69,
+        "to": 4.2332,
+        "approx": false,
+        "quarters": 4,
+        "derived": 0,
+        "reportedPeriod": "2026-09-30",
+        "baseline": "2026-06-30",
+        "change": 0.1472086720867209,
+        "impliedPe": 17.3
+      },
+      {
+        "t": "TSM",
+        "kind": "retire",
+        "reason": "consensus EPS is TWD against a USD ADR price; retire rather than convert",
+        "reportedPeriod": "2026-09-30",
+        "retired": true
+      },
+      {
+        "t": "PLTR",
+        "kind": "switch",
+        "from": 2.46,
+        "to": 2.3403,
+        "approx": false,
+        "quarters": 4,
+        "derived": 0,
+        "reportedPeriod": "2026-09-30",
+        "baseline": "2026-06-30",
+        "change": 0.04865853658536582,
+        "impliedPe": 72.8
+      },
+      {
+        "t": "ASML",
+        "kind": "switch",
+        "from": 53,
+        "to": 58.8502,
+        "approx": false,
+        "quarters": 4,
+        "derived": 0,
+        "reportedPeriod": "2026-09-30",
+        "baseline": "2026-06-30",
+        "change": 0.11038113207547172,
+        "impliedPe": 25.6
+      },
+      {
+        "t": "MRVL",
+        "kind": "switch",
+        "from": 6.2,
+        "to": 7.5488,
+        "approx": true,
+        "quarters": 3,
+        "derived": 1,
+        "reportedPeriod": "2026-12-31",
+        "baseline": "2026-09-30",
+        "change": 0.21754838709677415,
+        "impliedPe": 29.9
+      },
+      {
+        "t": "AVGO",
+        "kind": "switch",
+        "from": 17.25,
+        "to": 19.6367,
+        "approx": true,
+        "quarters": 2,
+        "derived": 2,
+        "reportedPeriod": "2026-12-31",
+        "baseline": "2026-09-30",
+        "change": 0.13835942028985515,
+        "impliedPe": 18.8
+      },
+      {
+        "t": "AAPL",
+        "kind": "switch",
+        "from": 8.8,
+        "to": 9.4965,
+        "approx": false,
+        "quarters": 4,
+        "derived": 0,
+        "reportedPeriod": "2026-09-30",
+        "baseline": "2026-06-30",
+        "change": 0.0791477272727271,
+        "impliedPe": 33.3
+      },
+      {
+        "t": "GOOGL",
+        "kind": "switch",
+        "from": 11.5,
+        "to": 14.1268,
+        "approx": false,
+        "quarters": 4,
+        "derived": 0,
+        "reportedPeriod": "2026-09-30",
+        "baseline": "2026-06-30",
+        "change": 0.22841739130434777,
+        "impliedPe": 24
       },
       {
         "t": "MU",
@@ -945,6 +1086,156 @@
         "reasons": [
           "EPS moves 27% (gate 25%)"
         ]
+      },
+      {
+        "t": "SNDK",
+        "kind": "held",
+        "from": 52,
+        "to": 31.2991,
+        "approx": false,
+        "quarters": 4,
+        "derived": 0,
+        "reportedPeriod": "2026-09-30",
+        "baseline": "2026-06-30",
+        "change": 0.3980942307692308,
+        "impliedPe": 55.5,
+        "reasons": [
+          "EPS moves 40% (gate 25%)"
+        ]
+      },
+      {
+        "t": "LITE",
+        "kind": "held",
+        "from": 23.29,
+        "to": 29.9228,
+        "approx": false,
+        "quarters": 4,
+        "derived": 0,
+        "reportedPeriod": "2026-09-30",
+        "baseline": "2026-06-30",
+        "change": 0.28479175611850577,
+        "impliedPe": 32.7,
+        "reasons": [
+          "EPS moves 28% (gate 25%)"
+        ]
+      },
+      {
+        "t": "TSLA",
+        "kind": "held",
+        "from": 4.8,
+        "to": 1.8432,
+        "approx": false,
+        "quarters": 4,
+        "derived": 0,
+        "reportedPeriod": "2026-09-30",
+        "baseline": "2026-06-30",
+        "change": 0.616,
+        "impliedPe": 199.7,
+        "reasons": [
+          "EPS moves 62% (gate 25%)"
+        ]
+      },
+      {
+        "t": "AMZN",
+        "kind": "held",
+        "from": 7.8,
+        "to": 10.071,
+        "approx": false,
+        "quarters": 4,
+        "derived": 0,
+        "reportedPeriod": "2026-09-30",
+        "baseline": "2026-06-30",
+        "change": 0.29115384615384615,
+        "impliedPe": 25.5,
+        "reasons": [
+          "EPS moves 29% (gate 25%)"
+        ]
+      },
+      {
+        "t": "AMD",
+        "kind": "held",
+        "from": 11.82,
+        "to": 15.1806,
+        "approx": false,
+        "quarters": 4,
+        "derived": 0,
+        "reportedPeriod": "2026-09-30",
+        "baseline": "2026-06-30",
+        "change": 0.28431472081218273,
+        "impliedPe": 33.3,
+        "reasons": [
+          "EPS moves 28% (gate 25%)"
+        ]
+      },
+      {
+        "t": "INTC",
+        "kind": "held",
+        "from": 3.6,
+        "to": 1.39,
+        "approx": false,
+        "quarters": 4,
+        "derived": 0,
+        "reportedPeriod": "2026-09-30",
+        "baseline": "2026-06-30",
+        "change": 0.6138888888888888,
+        "impliedPe": 75.2,
+        "reasons": [
+          "EPS moves 61% (gate 25%)"
+        ]
+      },
+      {
+        "t": "AMAT",
+        "kind": "held",
+        "from": 12.5,
+        "to": 19.7786,
+        "approx": false,
+        "quarters": 4,
+        "derived": 0,
+        "reportedPeriod": "2026-12-31",
+        "baseline": "2026-09-30",
+        "change": 0.582288,
+        "impliedPe": 23.9,
+        "reasons": [
+          "EPS moves 58% (gate 25%)"
+        ]
+      },
+      {
+        "t": "MSFT",
+        "kind": "held",
+        "from": 16.2,
+        "to": 21.1774,
+        "approx": false,
+        "quarters": 4,
+        "derived": 0,
+        "reportedPeriod": "2026-09-30",
+        "baseline": "2026-06-30",
+        "change": 0.3072469135802469,
+        "impliedPe": 23.3,
+        "reasons": [
+          "EPS moves 31% (gate 25%)"
+        ]
+      },
+      {
+        "t": "XPEV",
+        "kind": "blocked",
+        "reason": "consensus NTM is -3.2412 — loss-making, keep out of scope",
+        "reportedPeriod": "2026-09-30"
+      },
+      {
+        "t": "COHR",
+        "kind": "held",
+        "from": 16.38,
+        "to": 11.9175,
+        "approx": false,
+        "quarters": 4,
+        "derived": 0,
+        "reportedPeriod": "2026-09-30",
+        "baseline": "2026-06-30",
+        "change": 0.27243589743589736,
+        "impliedPe": 25.3,
+        "reasons": [
+          "EPS moves 27% (gate 25%)"
+        ]
       }
     ]
   },
@@ -955,6 +1246,7 @@
     "AVGO",
     "MU",
     "AMD",
+    "ASML",
     "INTC",
     "ORCL",
     "AMAT",
@@ -1215,6 +1507,31 @@
       "med": 606.2465376,
       "epsSource": "aj",
       "nextReport": "2027-02-01",
+      "breached": false,
+      "zoneChanged": false,
+      "isChange": false,
+      "counted": false
+    },
+    {
+      "t": "ASML",
+      "n": "ASML",
+      "tier": "other",
+      "threshold": 4,
+      "mcapM": 573130,
+      "price": 1295.4,
+      "move": -2.0565552699228653,
+      "zone": "Attractive",
+      "prevZone": "Attractive",
+      "pos": -0.931466935603303,
+      "prevPos": -0.8540862381456072,
+      "dPosPrice": -0.07658162164962393,
+      "dPosBands": -0.0007990758080717864,
+      "dPosTotal": -0.07738069745769571,
+      "lo": 1626.2352592000002,
+      "hi": 1981.4118592000002,
+      "med": 1803.8235592,
+      "epsSource": "cons",
+      "nextReport": "2027-01-27",
       "breached": false,
       "zoneChanged": false,
       "isChange": false,
