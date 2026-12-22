@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T00:54:07.453Z",
+  "fetchedAt": "2026-12-22T02:59:42.669Z",
   "source": "finnhub-free",
   "note": "Observational only. apply-estimates.js decides when a name switches off AJ.",
   "coverage": "22/22",
@@ -13,7 +13,7 @@
         {
           "period": "2026-12-31",
           "actual": 39.93,
-          "est": 39.3884
+          "est": 39.4917
         },
         {
           "period": "2026-09-30",
@@ -32,28 +32,28 @@
         }
       ],
       "symbol": "MU",
-      "consensusNtm": 196.5306,
+      "consensusNtm": 201.0577,
       "quarters": 3,
       "derived": 1,
-      "step": 1.08,
+      "step": 1.077,
       "forward": [
         {
           "fy": 2027,
           "q": 2,
           "reportDate": "2027-03-16",
-          "eps": 43.5775
+          "eps": 44.8094
         },
         {
           "fy": 2027,
           "q": 3,
           "reportDate": "2027-06-22",
-          "eps": 47.2617
+          "eps": 48.4138
         },
         {
           "fy": 2027,
           "q": 4,
           "reportDate": "2027-09-28",
-          "eps": 50.8164
+          "eps": 51.9302
         }
       ],
       "approx": true,
@@ -65,7 +65,7 @@
       ],
       "nextReport": "2027-03-16",
       "status": "ok",
-      "vsAj": 118.4
+      "vsAj": 123.4
     },
     "SNDK": {
       "ticker": "SNDK",
@@ -95,34 +95,34 @@
         }
       ],
       "symbol": "SNDK",
-      "consensusNtm": 31.5577,
+      "consensusNtm": 31.2991,
       "quarters": 4,
       "derived": 0,
-      "step": 1.069,
+      "step": 1.065,
       "forward": [
         {
           "fy": 2027,
           "q": 2,
           "reportDate": "2027-01-27",
-          "eps": 7.2629
+          "eps": 7.2562
         },
         {
           "fy": 2027,
           "q": 3,
           "reportDate": "2027-04-28",
-          "eps": 7.3089
+          "eps": 7.2505
         },
         {
           "fy": 2027,
           "q": 4,
           "reportDate": "2027-08-03",
-          "eps": 8.1209
+          "eps": 8.0313
         },
         {
           "fy": 2028,
           "q": 1,
           "reportDate": "2027-10-27",
-          "eps": 8.865
+          "eps": 8.7611
         }
       ],
       "approx": false,
@@ -134,7 +134,7 @@
       ],
       "nextReport": "2027-01-27",
       "status": "ok",
-      "vsAj": -39.3
+      "vsAj": -39.8
     },
     "LITE": {
       "ticker": "LITE",
@@ -164,34 +164,34 @@
         }
       ],
       "symbol": "LITE",
-      "consensusNtm": 29.733,
+      "consensusNtm": 29.9228,
       "quarters": 4,
       "derived": 0,
-      "step": 1.127,
+      "step": 1.132,
       "forward": [
         {
           "fy": 2027,
           "q": 2,
           "reportDate": "2027-02-01",
-          "eps": 6.1478
+          "eps": 6.1525
         },
         {
           "fy": 2027,
           "q": 3,
           "reportDate": "2027-05-03",
-          "eps": 6.9474
+          "eps": 6.9581
         },
         {
           "fy": 2027,
           "q": 4,
           "reportDate": "2027-08-09",
-          "eps": 7.8489
+          "eps": 7.8991
         },
         {
           "fy": 2028,
           "q": 1,
           "reportDate": "2027-11-01",
-          "eps": 8.7889
+          "eps": 8.9131
         }
       ],
       "approx": false,
@@ -203,7 +203,7 @@
       ],
       "nextReport": "2027-02-01",
       "status": "ok",
-      "vsAj": 27.7
+      "vsAj": 28.5
     },
     "ORCL": {
       "ticker": "ORCL",
@@ -233,22 +233,22 @@
         }
       ],
       "symbol": "ORCL",
-      "consensusNtm": 10.1076,
+      "consensusNtm": 8.9584,
       "quarters": 2,
       "derived": 2,
-      "step": 1.136,
+      "step": 1.038,
       "forward": [
         {
           "fy": 2027,
           "q": 3,
           "reportDate": "2027-03-08",
-          "eps": 2.0668
+          "eps": 2.1148
         },
         {
           "fy": 2027,
           "q": 4,
           "reportDate": "2027-06-08",
-          "eps": 2.3473
+          "eps": 2.1959
         }
       ],
       "approx": true,
@@ -260,7 +260,7 @@
       ],
       "nextReport": "2027-03-08",
       "status": "ok",
-      "vsAj": 10.5
+      "vsAj": -2.1
     },
     "META": {
       "ticker": "META",
@@ -290,34 +290,34 @@
         }
       ],
       "symbol": "META",
-      "consensusNtm": 32.5383,
+      "consensusNtm": 32.3701,
       "quarters": 4,
       "derived": 0,
-      "step": 1,
+      "step": 0.997,
       "forward": [
         {
           "fy": 2026,
           "q": 4,
           "reportDate": "2027-01-26",
-          "eps": 8.5385
+          "eps": 8.5354
         },
         {
           "fy": 2027,
           "q": 1,
           "reportDate": "2027-04-27",
-          "eps": 7.5535
+          "eps": 7.5318
         },
         {
           "fy": 2027,
           "q": 2,
           "reportDate": "2027-07-27",
-          "eps": 7.9143
+          "eps": 7.8513
         },
         {
           "fy": 2027,
           "q": 3,
           "reportDate": "2027-10-19",
-          "eps": 8.532
+          "eps": 8.4516
         }
       ],
       "approx": false,
@@ -329,7 +329,7 @@
       ],
       "nextReport": "2027-01-26",
       "status": "ok",
-      "vsAj": 6.7
+      "vsAj": 6.1
     },
     "NVDA": {
       "ticker": "NVDA",
@@ -359,34 +359,34 @@
         }
       ],
       "symbol": "NVDA",
-      "consensusNtm": 14.7003,
+      "consensusNtm": 14.7335,
       "quarters": 4,
       "derived": 0,
-      "step": 1.153,
+      "step": 1.155,
       "forward": [
         {
           "fy": 2027,
           "q": 4,
           "reportDate": "2027-02-23",
-          "eps": 2.9286
+          "eps": 2.9258
         },
         {
           "fy": 2028,
           "q": 1,
           "reportDate": "2027-05-18",
-          "eps": 3.372
+          "eps": 3.3764
         },
         {
           "fy": 2028,
           "q": 2,
           "reportDate": "2027-08-24",
-          "eps": 3.9081
+          "eps": 3.9211
         },
         {
           "fy": 2028,
           "q": 3,
           "reportDate": "2027-11-15",
-          "eps": 4.4916
+          "eps": 4.5102
         }
       ],
       "approx": false,
@@ -398,7 +398,7 @@
       ],
       "nextReport": "2027-02-23",
       "status": "ok",
-      "vsAj": -9
+      "vsAj": -8.8
     },
     "UBER": {
       "ticker": "UBER",
@@ -428,10 +428,10 @@
         }
       ],
       "symbol": "UBER",
-      "consensusNtm": 4.2218,
+      "consensusNtm": 4.2332,
       "quarters": 4,
       "derived": 0,
-      "step": 1.029,
+      "step": 1.031,
       "forward": [
         {
           "fy": 2026,
@@ -449,13 +449,13 @@
           "fy": 2027,
           "q": 2,
           "reportDate": "2027-08-03",
-          "eps": 1.0756
+          "eps": 1.0808
         },
         {
           "fy": 2027,
           "q": 3,
           "reportDate": "2027-11-08",
-          "eps": 1.1284
+          "eps": 1.1346
         }
       ],
       "approx": false,
@@ -467,7 +467,7 @@
       ],
       "nextReport": "2027-02-02",
       "status": "ok",
-      "vsAj": 14.4
+      "vsAj": 14.7
     },
     "TSLA": {
       "ticker": "TSLA",
@@ -497,16 +497,16 @@
         }
       ],
       "symbol": "TSLA",
-      "consensusNtm": 1.96,
+      "consensusNtm": 1.8432,
       "quarters": 4,
       "derived": 0,
-      "step": 1.071,
+      "step": 1.029,
       "forward": [
         {
           "fy": 2026,
           "q": 4,
           "reportDate": "2027-01-26",
-          "eps": 0.4686
+          "eps": 0.472
         },
         {
           "fy": 2027,
@@ -518,13 +518,13 @@
           "fy": 2027,
           "q": 2,
           "reportDate": "2027-07-20",
-          "eps": 0.5419
+          "eps": 0.4836
         },
         {
           "fy": 2027,
           "q": 3,
           "reportDate": "2027-10-19",
-          "eps": 0.576
+          "eps": 0.5141
         }
       ],
       "approx": false,
@@ -536,7 +536,7 @@
       ],
       "nextReport": "2027-01-26",
       "status": "ok",
-      "vsAj": -59.2
+      "vsAj": -61.6
     },
     "AMZN": {
       "ticker": "AMZN",
@@ -566,34 +566,34 @@
         }
       ],
       "symbol": "AMZN",
-      "consensusNtm": 10.0671,
+      "consensusNtm": 10.071,
       "quarters": 4,
       "derived": 0,
-      "step": 1.032,
+      "step": 1.033,
       "forward": [
         {
           "fy": 2026,
           "q": 4,
           "reportDate": "2027-02-03",
-          "eps": 2.4417
+          "eps": 2.4379
         },
         {
           "fy": 2027,
           "q": 1,
           "reportDate": "2027-04-27",
-          "eps": 2.3458
+          "eps": 2.343
         },
         {
           "fy": 2027,
           "q": 2,
           "reportDate": "2027-07-28",
-          "eps": 2.5985
+          "eps": 2.6032
         },
         {
           "fy": 2027,
           "q": 3,
           "reportDate": "2027-10-27",
-          "eps": 2.6811
+          "eps": 2.6869
         }
       ],
       "approx": false,
@@ -635,34 +635,34 @@
         }
       ],
       "symbol": "TSM",
-      "consensusNtm": 143.836,
+      "consensusNtm": 144.0751,
       "quarters": 4,
       "derived": 0,
-      "step": 1.063,
+      "step": 1.062,
       "forward": [
         {
           "fy": 2026,
           "q": 4,
           "reportDate": "2027-01-13",
-          "eps": 33.4763
+          "eps": 33.6021
         },
         {
           "fy": 2027,
           "q": 1,
           "reportDate": "2027-04-14",
-          "eps": 33.9401
+          "eps": 34.0787
         },
         {
           "fy": 2027,
           "q": 2,
           "reportDate": "2027-07-14",
-          "eps": 36.2411
+          "eps": 36.1844
         },
         {
           "fy": 2027,
           "q": 3,
           "reportDate": "2027-10-13",
-          "eps": 40.1785
+          "eps": 40.2099
         }
       ],
       "approx": false,
@@ -674,7 +674,7 @@
       ],
       "nextReport": "2027-01-13",
       "status": "ok",
-      "vsAj": 539.3
+      "vsAj": 540.3
     },
     "PLTR": {
       "ticker": "PLTR",
@@ -704,7 +704,7 @@
         }
       ],
       "symbol": "PLTR",
-      "consensusNtm": 2.3413,
+      "consensusNtm": 2.3403,
       "quarters": 4,
       "derived": 0,
       "step": 1.083,
@@ -725,13 +725,13 @@
           "fy": 2027,
           "q": 2,
           "reportDate": "2027-08-02",
-          "eps": 0.6002
+          "eps": 0.5999
         },
         {
           "fy": 2027,
           "q": 3,
           "reportDate": "2027-11-01",
-          "eps": 0.6779
+          "eps": 0.6772
         }
       ],
       "approx": false,
@@ -743,7 +743,7 @@
       ],
       "nextReport": "2027-02-01",
       "status": "ok",
-      "vsAj": -4.8
+      "vsAj": -4.9
     },
     "AMD": {
       "ticker": "AMD",
@@ -773,16 +773,16 @@
         }
       ],
       "symbol": "AMD",
-      "consensusNtm": 15.1962,
+      "consensusNtm": 15.1806,
       "quarters": 4,
       "derived": 0,
-      "step": 1.176,
+      "step": 1.175,
       "forward": [
         {
           "fy": 2026,
           "q": 4,
           "reportDate": "2027-02-01",
-          "eps": 2.9756
+          "eps": 2.9772
         },
         {
           "fy": 2027,
@@ -794,13 +794,13 @@
           "fy": 2027,
           "q": 2,
           "reportDate": "2027-08-02",
-          "eps": 4.0436
+          "eps": 4.0365
         },
         {
           "fy": 2027,
           "q": 3,
           "reportDate": "2027-11-01",
-          "eps": 4.8396
+          "eps": 4.8295
         }
       ],
       "approx": false,
@@ -812,7 +812,7 @@
       ],
       "nextReport": "2027-02-01",
       "status": "ok",
-      "vsAj": 28.6
+      "vsAj": 28.4
     },
     "ASML": {
       "ticker": "ASML",
@@ -842,34 +842,34 @@
         }
       ],
       "symbol": "ASML",
-      "consensusNtm": 58.8219,
+      "consensusNtm": 58.8502,
       "quarters": 4,
       "derived": 0,
-      "step": 1.007,
+      "step": 1.006,
       "forward": [
         {
           "fy": 2026,
           "q": 4,
           "reportDate": "2027-01-27",
-          "eps": 15.4758
+          "eps": 15.4816
         },
         {
           "fy": 2027,
           "q": 1,
           "reportDate": "2027-04-28",
-          "eps": 13.3722
+          "eps": 13.3916
         },
         {
           "fy": 2027,
           "q": 2,
           "reportDate": "2027-07-21",
-          "eps": 14.187
+          "eps": 14.2084
         },
         {
           "fy": 2027,
           "q": 3,
           "reportDate": "2027-10-20",
-          "eps": 15.7869
+          "eps": 15.7686
         }
       ],
       "approx": false,
@@ -911,10 +911,10 @@
         }
       ],
       "symbol": "INTC",
-      "consensusNtm": 1.3887,
+      "consensusNtm": 1.39,
       "quarters": 4,
       "derived": 0,
-      "step": 1.26,
+      "step": 1.261,
       "forward": [
         {
           "fy": 2026,
@@ -938,7 +938,7 @@
           "fy": 2027,
           "q": 3,
           "reportDate": "2027-10-27",
-          "eps": 0.5082
+          "eps": 0.5095
         }
       ],
       "approx": false,
@@ -980,15 +980,15 @@
         }
       ],
       "symbol": "MRVL",
-      "consensusNtm": 6.8072,
+      "consensusNtm": 7.5488,
       "quarters": 3,
       "derived": 1,
-      "step": 1.08,
+      "step": 1.162,
       "forward": [
         {
           "fy": 2027,
           "q": 4,
-          "reportDate": "2027-03-04",
+          "reportDate": "2027-03-03",
           "eps": 1.4878
         },
         {
@@ -1001,7 +1001,7 @@
           "fy": 2028,
           "q": 2,
           "reportDate": "2027-08-25",
-          "eps": 1.7338
+          "eps": 2.0103
         }
       ],
       "approx": true,
@@ -1011,9 +1011,9 @@
         "FY2028Q2",
         "derived"
       ],
-      "nextReport": "2027-03-04",
+      "nextReport": "2027-03-03",
       "status": "ok",
-      "vsAj": 9.8
+      "vsAj": 21.8
     },
     "AMAT": {
       "ticker": "AMAT",
@@ -1043,10 +1043,10 @@
         }
       ],
       "symbol": "AMAT",
-      "consensusNtm": 19.8152,
+      "consensusNtm": 19.7786,
       "quarters": 4,
       "derived": 0,
-      "step": 1.071,
+      "step": 1.07,
       "forward": [
         {
           "fy": 2027,
@@ -1064,13 +1064,13 @@
           "fy": 2027,
           "q": 3,
           "reportDate": "2027-08-11",
-          "eps": 5.1249
+          "eps": 5.1097
         },
         {
           "fy": 2027,
           "q": 4,
           "reportDate": "2027-11-10",
-          "eps": 5.4776
+          "eps": 5.4562
         }
       ],
       "approx": false,
@@ -1082,7 +1082,7 @@
       ],
       "nextReport": "2027-02-10",
       "status": "ok",
-      "vsAj": 58.5
+      "vsAj": 58.2
     },
     "AVGO": {
       "ticker": "AVGO",
@@ -1112,22 +1112,22 @@
         }
       ],
       "symbol": "AVGO",
-      "consensusNtm": 19.8032,
+      "consensusNtm": 19.6367,
       "quarters": 2,
       "derived": 2,
-      "step": 1.09,
+      "step": 1.084,
       "forward": [
         {
           "fy": 2027,
           "q": 1,
           "reportDate": "2027-03-02",
-          "eps": 4.3326
+          "eps": 4.3348
         },
         {
           "fy": 2027,
           "q": 2,
           "reportDate": "2027-06-01",
-          "eps": 4.721
+          "eps": 4.6971
         }
       ],
       "approx": true,
@@ -1139,7 +1139,7 @@
       ],
       "nextReport": "2027-03-02",
       "status": "ok",
-      "vsAj": 14.8
+      "vsAj": 13.8
     },
     "MSFT": {
       "ticker": "MSFT",
@@ -1169,34 +1169,34 @@
         }
       ],
       "symbol": "MSFT",
-      "consensusNtm": 21.1501,
+      "consensusNtm": 21.1774,
       "quarters": 4,
       "derived": 0,
-      "step": 1.053,
+      "step": 1.055,
       "forward": [
         {
           "fy": 2027,
           "q": 2,
           "reportDate": "2027-01-26",
-          "eps": 4.9671
+          "eps": 4.9658
         },
         {
           "fy": 2027,
           "q": 3,
           "reportDate": "2027-04-27",
-          "eps": 5.055
+          "eps": 5.0552
         },
         {
           "fy": 2027,
           "q": 4,
           "reportDate": "2027-07-27",
-          "eps": 5.3207
+          "eps": 5.3336
         },
         {
           "fy": 2028,
           "q": 1,
           "reportDate": "2027-10-26",
-          "eps": 5.8073
+          "eps": 5.8228
         }
       ],
       "approx": false,
@@ -1208,7 +1208,7 @@
       ],
       "nextReport": "2027-01-26",
       "status": "ok",
-      "vsAj": 30.6
+      "vsAj": 30.7
     },
     "AAPL": {
       "ticker": "AAPL",
@@ -1238,7 +1238,7 @@
         }
       ],
       "symbol": "AAPL",
-      "consensusNtm": 9.4898,
+      "consensusNtm": 9.4965,
       "quarters": 4,
       "derived": 0,
       "step": 0.909,
@@ -1259,13 +1259,13 @@
           "fy": 2027,
           "q": 3,
           "reportDate": "2027-07-28",
-          "eps": 2.1112
+          "eps": 2.1125
         },
         {
           "fy": 2027,
           "q": 4,
           "reportDate": "2027-11-01",
-          "eps": 2.221
+          "eps": 2.2264
         }
       ],
       "approx": false,
@@ -1277,7 +1277,7 @@
       ],
       "nextReport": "2027-01-27",
       "status": "ok",
-      "vsAj": 7.8
+      "vsAj": 7.9
     },
     "GOOGL": {
       "ticker": "GOOGL",
@@ -1307,7 +1307,7 @@
         }
       ],
       "symbol": "GOOGL",
-      "consensusNtm": 14.1522,
+      "consensusNtm": 14.1268,
       "quarters": 4,
       "derived": 0,
       "step": 1.059,
@@ -1316,25 +1316,25 @@
           "fy": 2026,
           "q": 4,
           "reportDate": "2027-02-02",
-          "eps": 3.2368
+          "eps": 3.2349
         },
         {
           "fy": 2027,
           "q": 1,
           "reportDate": "2027-04-27",
-          "eps": 3.4246
+          "eps": 3.4151
         },
         {
           "fy": 2027,
           "q": 2,
           "reportDate": "2027-07-20",
-          "eps": 3.6516
+          "eps": 3.635
         },
         {
           "fy": 2027,
           "q": 3,
           "reportDate": "2027-10-26",
-          "eps": 3.8392
+          "eps": 3.8418
         }
       ],
       "approx": false,
@@ -1346,7 +1346,7 @@
       ],
       "nextReport": "2027-02-02",
       "status": "ok",
-      "vsAj": 23.1
+      "vsAj": 22.8
     },
     "XPEV": {
       "ticker": "XPEV",
@@ -1376,7 +1376,7 @@
         }
       ],
       "symbol": "XPEV",
-      "consensusNtm": -2.1027,
+      "consensusNtm": -3.2412,
       "quarters": 4,
       "derived": 0,
       "step": null,
@@ -1385,25 +1385,25 @@
           "fy": 2026,
           "q": 4,
           "reportDate": "2027-03-18",
-          "eps": -0.5982
+          "eps": -0.5824
         },
         {
           "fy": 2027,
           "q": 1,
           "reportDate": "2027-05-26",
-          "eps": -0.7293
+          "eps": -1.241
         },
         {
           "fy": 2027,
           "q": 2,
           "reportDate": "2027-08-23",
-          "eps": -0.4233
+          "eps": -0.7582
         },
         {
           "fy": 2027,
           "q": 3,
           "reportDate": "2027-11-15",
-          "eps": -0.3519
+          "eps": -0.6596
         }
       ],
       "approx": false,
@@ -1445,34 +1445,34 @@
         }
       ],
       "symbol": "COHR",
-      "consensusNtm": 11.9455,
+      "consensusNtm": 11.9175,
       "quarters": 4,
       "derived": 0,
-      "step": 1.125,
+      "step": 1.124,
       "forward": [
         {
           "fy": 2027,
           "q": 2,
           "reportDate": "2027-02-02",
-          "eps": 2.4545
+          "eps": 2.4547
         },
         {
           "fy": 2027,
           "q": 3,
           "reportDate": "2027-05-04",
-          "eps": 2.8017
+          "eps": 2.794
         },
         {
           "fy": 2027,
           "q": 4,
           "reportDate": "2027-08-10",
-          "eps": 3.1913
+          "eps": 3.1784
         },
         {
           "fy": 2028,
           "q": 1,
           "reportDate": "2027-11-02",
-          "eps": 3.498
+          "eps": 3.4904
         }
       ],
       "approx": false,
@@ -1484,7 +1484,7 @@
       ],
       "nextReport": "2027-02-02",
       "status": "ok",
-      "vsAj": -27.1
+      "vsAj": -27.2
     }
   }
 }
