@@ -989,6 +989,6 @@
     ]
   },
   "method": "accrual",
-  "builtAt": "2027-01-01T02:22:50.040Z",
+  "builtAt": "2027-01-01T09:36:37.731Z",
   "_comment": "DAILY NTM EPS. Built by build-eps-series.js as a 12-month window sliding across quarterly EPS (actuals behind, consensus ahead), so earnings accrue continuously and the corridor slopes. Names still on AJ keep his level and take only the shape of the consensus curve. Do not overwrite with a flat value."
 }
